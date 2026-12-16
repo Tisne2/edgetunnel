@@ -1,8 +1,11 @@
-name = "v20251104"
+name = "xhn7410worker"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[vars]
+HOST = "w.xhn7410node.cc.cd"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "45178aa0413643b4b2cac219b94c7e1b"
